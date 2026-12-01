@@ -77,6 +77,11 @@
     {
       "key": "saga_session_id",
       "value": ""
+    },
+    {
+      "key": "stranger_id",
+      "value": "f6b8c0d4-5a7e-4f9c-b123-4d6e8f0a2b54",
+      "description": "repeat_offender, seeded by Player and in no Discord DMs session"
     }
   ],
   "item": [
@@ -509,8 +514,8 @@
               },
               {
                 "key": "X-Player-Id",
-                "value": "5d2c8e4a-7b1f-4c3d-9e6a-0b8f2d4c6e13",
-                "description": "a player who is not in the session"
+                "value": "{{stranger_id}}",
+                "description": "a real player who is not in the session (repeat_offender): since Gateway 5.0.0 an unknown player is 401"
               }
             ],
             "url": {
@@ -664,7 +669,8 @@
               },
               {
                 "key": "X-Player-Id",
-                "value": "5d2c8e4a-7b1f-4c3d-9e6a-0b8f2d4c6e13"
+                "value": "{{stranger_id}}",
+                "description": "a real player who is not in the session (repeat_offender): since Gateway 5.0.0 an unknown player is 401"
               }
             ],
             "url": {

@@ -1550,7 +1550,7 @@
           }
         },
         {
-          "name": "delete the same player again (404 PLAYER_NOT_FOUND)",
+          "name": "the deleted player's token is refused by the Gateway (401 UNAUTHENTICATED; Lab 5 checks that the player exists, the next request checks the service's 404)",
           "request": {
             "method": "DELETE",
             "url": "{{base_url}}/players/{{veteran_id}}",

@@ -24,7 +24,7 @@
                   "pm.test('200', () => pm.response.to.have.status(200));",
                   "const b = pm.response.json();",
                   "pm.test('names the broker', () => pm.expect(b.service).to.eql('message-broker'));",
-                  "pm.test('a Lab 4 version', () => pm.expect(b.version).to.match(/^4\\.\\d+\\.\\d+$/));"
+                  "pm.test('a Lab 5 version', () => pm.expect(b.version).to.match(/^5\\.\\d+\\.\\d+$/));"
                 ]
               }
             }
